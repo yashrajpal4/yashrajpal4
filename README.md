@@ -1,4 +1,4 @@
-![Animated Pixel Art Coding Room](./assets/coding-room.gif)
+![Animated Pixel Art Coding Room](Neon Green Cyberpunk Coding Room Animation.gif)
 
 # YASHRAJ PAL
 
