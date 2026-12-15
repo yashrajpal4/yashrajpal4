@@ -85,7 +85,6 @@ mindset: Learn. Build. Improve. Repeat.
 ![GitHub Contribution Calendar](https://ghchart.rshah.org/39D353/yashrajpal4)
 
 ---
-
 ### `06 / CONTRIBUTION SNAKE`
 
 ![Contribution Snake](.github/workflows/snake.yml)
@@ -97,6 +96,7 @@ mindset: Learn. Build. Improve. Repeat.
 ![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=yashrajpal4&theme=github-compact&hide_border=true&area=true&custom_title=Yashraj%20Pal%27s%20Contribution%20Activity)
 
 ---
+
 
 ### `08 / CURRENT STATUS`
 
