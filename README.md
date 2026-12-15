@@ -88,7 +88,7 @@ mindset: Learn. Build. Improve. Repeat.
 
 ### `06 / CONTRIBUTION SNAKE`
 
-![Contribution Snake](https://raw.githubusercontent.com/yashrajpal4/yashrajpal4/output/github-contribution-grid-snake-dark.svg)
+![Contribution Snake](.github/workflows/snake.yml)
 
 ---
 
