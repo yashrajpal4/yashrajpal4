@@ -11,7 +11,6 @@
 
 [![GitHub](https://img.shields.io/badge/GITHUB-39D353?style=for-the-badge&logo=github&logoColor=black)](https://github.com/yashrajpal4)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0D1117?style=for-the-badge&logo=linkedin&logoColor=39D353)](https://www.linkedin.com/in/yashraj-pal-b614a436a/)
-[![vercel](https://img.shields.io/badge/GITHUB-39D353?style=for-the-badge&logo=github&logoColor=black)]([https://github.com/yashrajpal4](https://portfolio-jade-zeta-17.vercel.app/))
 
 ---
 
